@@ -1,0 +1,6 @@
+category,proposed,true_duplicates,precision
+access,61,58,0.951
+bug,146,142,0.973
+data_issue,69,67,0.971
+feature_request,166,93,0.56
+how_to,523,159,0.304

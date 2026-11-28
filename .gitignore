@@ -1,0 +1,12 @@
+# local only
+DECISIONS.md
+.env
+# raw cache and answer key
+data/raw/
+data/_hidden_truth.csv
+# generated
+data/clinical_ba.duckdb
+data/clinical_ba.duckdb.wal
+build/
+__pycache__/
+.ipynb_checkpoints/

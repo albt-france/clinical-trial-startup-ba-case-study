@@ -1,0 +1,121 @@
+study_id,phase,therapeutic_area,planning_start_date,n_countries_planned
+ST001,Phase III,Neurology,2023-01-12,4
+ST002,Phase II,Oncology,2023-02-23,2
+ST003,Phase I,Infectious disease,2023-03-04,1
+ST004,Phase III,Infectious disease,2023-04-01,9
+ST005,Phase II,Neurology,2023-04-06,7
+ST006,Phase III,Metabolic,2023-04-18,4
+ST007,Phase II,Metabolic,2023-05-02,3
+ST008,Phase II,Neurology,2023-05-06,2
+ST009,Phase III,Immunology,2023-05-10,10
+ST010,Phase III,Neurology,2023-05-13,12
+ST011,Phase III,Cardiovascular,2023-05-17,12
+ST012,Phase II,Cardiovascular,2023-06-11,2
+ST013,Phase II,Neurology,2023-06-30,6
+ST014,Phase II,Metabolic,2023-07-02,1
+ST015,Phase II,Oncology,2023-07-16,6
+ST016,Phase II,Immunology,2023-07-16,1
+ST017,Phase III,Immunology,2023-08-05,12
+ST018,Phase II,Neurology,2023-08-14,1
+ST019,Phase III,Neurology,2023-08-20,6
+ST020,Phase III,Infectious disease,2023-09-14,11
+ST021,Phase III,Immunology,2023-09-23,6
+ST022,Phase II,Cardiovascular,2023-10-01,2
+ST023,Phase II,Neurology,2023-10-10,1
+ST024,Phase I,Neurology,2023-11-15,10
+ST025,Phase II,Cardiovascular,2023-11-15,1
+ST026,Phase II,Oncology,2023-12-11,1
+ST027,Phase III,Metabolic,2024-01-23,9
+ST028,Phase III,Oncology,2024-01-24,4
+ST029,Phase III,Metabolic,2024-02-09,6
+ST030,Phase III,Cardiovascular,2024-03-13,5
+ST031,Phase III,Metabolic,2024-04-01,9
+ST032,Phase III,Cardiovascular,2024-04-07,6
+ST033,Phase II,Immunology,2024-05-11,5
+ST034,Phase III,Cardiovascular,2024-05-24,7
+ST035,Phase II,Infectious disease,2024-05-28,12
+ST036,Phase II,Oncology,2024-06-02,3
+ST037,Phase III,Oncology,2024-06-03,9
+ST038,Phase III,Immunology,2024-06-26,4
+ST039,Phase II,Metabolic,2024-07-17,11
+ST040,Phase I,Cardiovascular,2024-07-29,3
+ST041,Phase III,Oncology,2024-08-29,3
+ST042,Phase II,Cardiovascular,2024-09-01,3
+ST043,Phase III,Neurology,2024-09-04,9
+ST044,Phase III,Infectious disease,2024-09-06,12
+ST045,Phase II,Oncology,2024-09-07,3
+ST046,Phase III,Immunology,2024-09-12,5
+ST047,Phase III,Oncology,2024-09-16,4
+ST048,Phase III,Metabolic,2024-09-22,10
+ST049,Phase III,Neurology,2024-09-22,10
+ST050,Phase II,Immunology,2024-10-04,3
+ST051,Phase III,Metabolic,2024-10-10,12
+ST052,Phase I,Metabolic,2024-10-15,1
+ST053,Phase II,Immunology,2024-10-19,12
+ST054,Phase III,Metabolic,2024-10-21,6
+ST055,Phase III,Oncology,2024-10-22,11
+ST056,Phase III,Cardiovascular,2024-10-28,1
+ST057,Phase II,Infectious disease,2024-11-27,2
+ST058,Phase III,Immunology,2024-12-01,7
+ST059,Phase II,Immunology,2024-12-08,10
+ST060,Phase I,Metabolic,2024-12-19,1
+ST061,Phase III,Neurology,2025-01-07,9
+ST062,Phase III,Immunology,2025-02-02,8
+ST063,Phase II,Neurology,2025-02-04,6
+ST064,Phase III,Immunology,2025-02-15,6
+ST065,Phase III,Infectious disease,2025-02-16,9
+ST066,Phase III,Cardiovascular,2025-03-01,11
+ST067,Phase III,Oncology,2025-03-07,2
+ST068,Phase I,Metabolic,2025-05-31,1
+ST069,Phase III,Metabolic,2025-06-03,12
+ST070,Phase III,Neurology,2025-07-04,12
+ST071,Phase III,Metabolic,2025-07-05,12
+ST072,Phase III,Immunology,2025-07-19,1
+ST073,Phase II,Oncology,2025-07-24,1
+ST074,Phase II,Immunology,2025-07-26,4
+ST075,Phase I,Cardiovascular,2025-08-06,1
+ST076,Phase II,Immunology,2025-08-13,8
+ST077,Phase III,Infectious disease,2025-08-13,12
+ST078,Phase III,Oncology,2025-08-18,10
+ST079,Phase II,Infectious disease,2025-09-02,1
+ST080,Phase I,Metabolic,2025-09-06,1
+ST081,Phase II,Infectious disease,2025-09-07,4
+ST082,Phase II,Immunology,2025-09-13,9
+ST083,Phase II,Immunology,2025-10-01,3
+ST084,Phase II,Neurology,2025-10-26,1
+ST085,Phase I,Metabolic,2025-11-06,6
+ST086,Phase I,Oncology,2025-11-08,1
+ST087,Phase II,Oncology,2025-11-26,11
+ST088,Phase I,Neurology,2025-11-29,1
+ST089,Phase II,Metabolic,2025-12-01,8
+ST090,Phase I,Cardiovascular,2025-12-10,1
+ST091,Phase I,Immunology,2025-12-18,1
+ST092,Phase II,Cardiovascular,2025-12-25,3
+ST093,Phase I,Immunology,2025-12-28,1
+ST094,Phase III,Infectious disease,2025-12-29,7
+ST095,Phase I,Oncology,2026-01-04,4
+ST096,Phase I,Infectious disease,2026-01-06,2
+ST097,Phase II,Infectious disease,2026-01-18,5
+ST098,Phase III,Cardiovascular,2026-01-19,10
+ST099,Phase I,Neurology,2026-01-31,1
+ST100,Phase I,Metabolic,2026-01-31,1
+ST101,Phase I,Cardiovascular,2026-02-25,1
+ST102,Phase II,Cardiovascular,2026-03-04,2
+ST103,Phase I,Oncology,2026-03-10,3
+ST104,Phase II,Infectious disease,2026-03-11,1
+ST105,Phase III,Immunology,2026-03-11,12
+ST106,Phase II,Immunology,2026-03-20,1
+ST107,Phase I,Infectious disease,2026-03-23,2
+ST108,Phase I,Immunology,2026-04-11,1
+ST109,Phase I,Immunology,2026-04-15,1
+ST110,Phase II,Cardiovascular,2026-04-16,5
+ST111,Phase I,Neurology,2026-05-27,4
+ST112,Phase I,Metabolic,2026-06-03,1
+ST113,Phase II,Infectious disease,2026-06-10,4
+ST114,Phase I,Metabolic,2026-06-20,1
+ST115,Phase I,Infectious disease,2026-07-14,1
+ST116,Phase II,Cardiovascular,2026-07-20,4
+ST117,Phase I,Neurology,2026-08-08,1
+ST118,Phase I,Cardiovascular,2026-09-15,1
+ST119,Phase II,Neurology,2026-09-20,3
+ST120,Phase II,Infectious disease,2026-09-26,7

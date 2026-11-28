@@ -1,0 +1,3 @@
+model,auc_held_out_studies,train_sites,test_sites
+without first_patient_in_date (honest),0.479,1725,761
+with first_patient_in_date (leakage),0.977,1725,761

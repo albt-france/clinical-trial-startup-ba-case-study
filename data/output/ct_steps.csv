@@ -1,0 +1,13 @@
+phase,step,sites,median_days,p25_days,p75_days
+Phase I,1 Allocation -> site selected,295,22.0,13.0,32.5
+Phase I,2 Site selected -> initiation visit,275,79.0,66.5,91.0
+Phase I,3 Regulatory approval -> initiation visit,275,48.0,26.0,67.0
+Phase I,4 Contract signed -> initiation visit,264,20.0,16.0,23.0
+Phase II,1 Allocation -> site selected,829,21.0,13.0,32.0
+Phase II,2 Site selected -> initiation visit,757,109.0,94.0,126.0
+Phase II,3 Regulatory approval -> initiation visit,757,84.0,63.0,106.0
+Phase II,4 Contract signed -> initiation visit,739,20.0,17.0,23.0
+Phase III,1 Allocation -> site selected,1558,21.0,12.0,33.0
+Phase III,2 Site selected -> initiation visit,1524,151.0,133.0,175.0
+Phase III,3 Regulatory approval -> initiation visit,1524,122.0,94.0,152.0
+Phase III,4 Contract signed -> initiation visit,1493,21.0,17.0,23.0

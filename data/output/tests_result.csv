@@ -1,0 +1,12 @@
+test_id,test,passed,observed
+T01,"Event 1: impossible activations in one country only, after the migration",True,"1 country, 63 sites, from 2025-03-10"
+T02,Event 2: duplicate candidates proposed (~600 expected),True,965 candidates
+T03,Event 3: definition change shortens recorded cycle time by ~3 weeks,True,0.0 / -21.0 days
+T04,"Event 4: Simpson - overall median down in 2026, up in every phase",True,"140.0 -> 127.0, phases up: 3"
+T05,Event 5: two countries override > 40% with one dominant reason,True,"2 countries, min share 0.845"
+T06,Event 6: clustered bulk-import bug after one release,True,74 after vs 0 before
+T07,Event 7: leakage - near-perfect AUC only with first_patient_in_date,True,0.977 vs 0.479
+T08,"Event 8: how-to spike after releases, bugs flat (false signal, not escalated)",True,3.54x vs 1.09x
+T09,No published group below 5 (CTIS and per-country tables),True,min group 5
+T10,"Totals agree (feedback, CTIS trials, one site decision per site)",True,"4000/4000, 5000/5000, 2691/2691"
+T11,"No sponsor name, trial number, title or contact column in CTIS tables",True,0 columns

@@ -1,0 +1,3 @@
+product,rec_type,decisions,acceptance_rate
+Country Allocation,country_allocation,614,0.458
+Site Selection,site_selection,2691,0.824

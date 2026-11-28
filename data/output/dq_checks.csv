@@ -1,0 +1,9 @@
+check_id,dimension,rule,failing_rows,total_rows,pct_rows
+QC01,Validity,Site activated before regulatory approval,63,2691,2.34
+QC02,Validity,Site initiation visit before site selection,0,2691,0.0
+QC03,Validity,Contract signed after site initiation visit,0,2691,0.0
+QC04,Completeness,Contract date missing although the site initiation visit is recorded,60,2691,2.23
+QC05,Completeness,Site initiation visit missing although first patient in is recorded,39,2691,1.45
+QC06,Uniqueness,Duplicate site_id,0,2691,0.0
+QC07,Consistency,Activation date equals contract date (definition in force from 2025-07-01),937,2691,34.82
+QC08,Timeliness,"Selected more than 300 days ago, still not activated (open or missing)",23,2691,0.85

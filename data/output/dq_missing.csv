@@ -1,0 +1,8 @@
+column_name,missing,total
+first_patient_in_date,166,2691
+contract_signed_date,136,2691
+site_initiation_visit_date,135,2691
+site_activated_date,98,2691
+regulatory_approval_date,28,2691
+site_selected_date,9,2691
+allocation_decision_date,0,2691

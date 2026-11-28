@@ -1,0 +1,17 @@
+country_code,decisions,overrides,override_rate,top_reason,top_reason_share
+IT,239,116,0.485,Competing studies at site,0.845
+NL,195,91,0.467,Competing studies at site,0.857
+DK,116,16,0.138,Competing studies at site,0.313
+HU,160,22,0.138,Contract terms,0.455
+CZ,164,22,0.134,Patient population mismatch,0.455
+DE,299,40,0.134,Competing studies at site,0.25
+BE,195,26,0.133,Competing studies at site,0.385
+FR,215,26,0.121,Investigator availability,0.423
+AT,110,13,0.118,Investigator availability,0.385
+ES,259,30,0.116,Previous site performance,0.333
+SE,97,11,0.113,Competing studies at site,0.273
+FI,73,8,0.11,Competing studies at site,0.375
+PL,228,24,0.105,Previous site performance,0.458
+GR,170,16,0.094,Competing studies at site,0.25
+PT,111,10,0.09,Investigator availability,0.3
+IE,60,3,0.05,Investigator availability,0.667

@@ -1,0 +1,21 @@
+week,bigram,items,usual_weekly_level
+2025-12-15,200 rows,11,0.0
+2025-12-22,200 rows,11,0.0
+2025-12-15,500 files,8,0.0
+2025-12-22,500 files,8,0.0
+2025-12-08,bulk import,16,0.0
+2025-12-15,bulk import,30,0.0
+2025-12-22,bulk import,22,0.0
+2025-12-15,duplicate sites,9,0.0
+2025-12-15,error 500,8,0.0
+2025-12-22,error 500,8,0.0
+2025-12-15,files 200,8,0.0
+2025-12-22,files 200,8,0.0
+2025-12-22,import site,9,0.0
+2025-12-15,import sites,8,0.0
+2025-12-15,selection bulk,9,0.0
+2025-12-22,selection fails,9,0.0
+2025-12-15,site selection,18,1.0
+2025-12-22,site selection,15,1.0
+2025-12-15,sites created,9,0.0
+2025-12-15,update bulk,8,0.0

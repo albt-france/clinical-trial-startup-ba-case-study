@@ -1,0 +1,9 @@
+decision_year,rec_type,decisions,acceptance_rate
+2023,country_allocation,133,0.459
+2023,site_selection,563,0.822
+2024,country_allocation,215,0.46
+2024,site_selection,873,0.835
+2025,country_allocation,176,0.466
+2025,site_selection,768,0.814
+2026,country_allocation,90,0.433
+2026,site_selection,478,0.82

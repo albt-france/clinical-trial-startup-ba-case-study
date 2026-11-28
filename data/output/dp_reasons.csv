@@ -1,0 +1,11 @@
+country_group,override_reason,overrides
+All other countries,Previous site performance,58
+All other countries,Competing studies at site,56
+All other countries,Contract terms,52
+All other countries,Patient population mismatch,52
+All other countries,Investigator availability,49
+Countries with override rate > 40%,Competing studies at site,176
+Countries with override rate > 40%,Patient population mismatch,12
+Countries with override rate > 40%,Investigator availability,8
+Countries with override rate > 40%,Contract terms,7
+Countries with override rate > 40%,Previous site performance,4

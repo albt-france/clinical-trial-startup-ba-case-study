@@ -1,0 +1,4 @@
+change_id,effective_date,milestone,definition,documented_in
+D01,2023-01-01,site_activated,Date of the site initiation visit (SIV),Start-Up Tracker user guide v1
+D02,2024-04-01,site_selected,"Date the site is confirmed in Site Selection (was: date added to shortlist); no change in data, field relabelled",Release notes Site Selection 1.4
+D03,2025-07-01,site_activated,Date the site contract is fully signed (was: date of the site initiation visit),"Operations process update, not in product release notes"
